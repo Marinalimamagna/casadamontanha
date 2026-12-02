@@ -12,9 +12,9 @@ const config = {
 
     airbnb: "https://www.airbnb.com.br/rooms/1432636638892477240",
 
-    endereco: "",
+    endereco: "Zona rural de Santana do Riacho - MG",
 
-    googleMaps: "",
+    googleMaps: "https://maps.app.goo.gl/SPw9T5p7kEw6bxPn9",
 
     // Fotografias do cabeçalho
     fotosCapa: [
@@ -32,25 +32,55 @@ const config = {
     // Galeria completa
     fotos: [
 
-        // Fotografias atuais - posições preservadas
+        // Fotografias principais
         "./foto1.avif",
         "./foto 4.avif",
         "./foto2.avif",
 
-        // Novas fotografias
+        // Área externa
         "./foto 5.avif",
         "./area externa.avif",
         "./area externa 2.avif",
+
+        // Natureza
         "./jardim.jpeg",
         "./cachueira.avif",
         "./cachueira 2.avif",
-        "./quarto.avif",
-        "./quarto1.avif",
-        "./quarto2.avif",
+
+        // Novas fotografias dos quartos
+        "./Quarto Aconchegante com Cama Bege.png",
+        "./Quarto Minimalista com Cama Arrumada.png",
+        "./Quarto neutro com cama impecável.png",
+
+        // Ambientes internos
         "./cozinha.avif",
         "./corredor.jpeg",
         "./banheiro.avif",
         "./banheiro2.avif"
+
+    ],
+
+    // Descrições das fotografias
+    descricoesFotos: [
+
+        "Vista da Casa na Montanha",
+        "Paisagem e natureza da hospedagem",
+        "Casa na Montanha",
+        "Vista da propriedade",
+        "Área externa da hospedagem",
+        "Espaço externo em meio à natureza",
+        "Jardim da propriedade",
+        "Cachoeira em meio à natureza",
+        "Belezas naturais da região",
+
+        "Quarto aconchegante com roupa de cama bege",
+        "Quarto com decoração minimalista e roupa de cama em tons neutros",
+        "Quarto com cama arrumada e iluminação natural",
+
+        "Cozinha da hospedagem",
+        "Corredor interno da casa",
+        "Banheiro da hospedagem",
+        "Detalhes do banheiro"
 
     ]
 
@@ -238,17 +268,19 @@ config.fotos.forEach((foto, index) => {
 
     item.type = "button";
 
+    const descricao = config.descricoesFotos[index] ||
+        `Fotografia da Casa na Montanha ${index + 1}`;
+
     item.setAttribute(
         "aria-label",
-        `Ampliar fotografia ${index + 1}`
+        `Ampliar: ${descricao}`
     );
 
     const imagem = document.createElement("img");
 
     imagem.src = foto;
 
-    imagem.alt =
-        `Fotografia da Casa na Montanha ${index + 1}`;
+    imagem.alt = descricao;
 
     imagem.loading = "lazy";
 
@@ -293,6 +325,7 @@ function atualizarFoto() {
     lightboxImage.src = config.fotos[fotoAtual];
 
     lightboxImage.alt =
+        config.descricoesFotos[fotoAtual] ||
         `Fotografia da hospedagem ${fotoAtual + 1}`;
 
     imageCounter.textContent =
