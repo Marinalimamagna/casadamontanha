@@ -1,0 +1,796 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Casa na Montanha | Seu refúgio na natureza</title>
+
+    <meta name="description"
+          content="Desconecte-se da rotina e viva momentos especiais em uma casa na montanha.">
+
+    <meta name="theme-color" content="#344536">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         LOGO VETORIAL PERSONALIZADA
+    =========================================== -->
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         style="position: absolute; width: 0; height: 0;"
+         aria-hidden="true">
+
+        <symbol id="brandLogo" viewBox="0 0 100 90">
+
+            <g fill="none"
+               stroke="currentColor"
+               stroke-width="1.8"
+               stroke-linecap="round"
+               stroke-linejoin="round">
+
+                <!-- Sol -->
+
+                <circle cx="70"
+                        cy="15"
+                        r="8"
+                        stroke="#b7a17d"/>
+
+                <!-- Montanhas -->
+
+                <path d="M5 45 L30 10 L52 35 L68 22 L95 45"/>
+
+                <!-- Detalhe da montanha -->
+
+                <path d="M21 23 L30 10 L39 23"
+                      stroke="#b7a17d"/>
+
+                <!-- Telhado -->
+
+                <path d="M18 49 L50 28 L82 49 Z"
+                      class="logo-roof"/>
+
+                <!-- Estrutura da casa -->
+
+                <path d="M23 49 V67 H77 V49"/>
+
+                <!-- Varanda -->
+
+                <path d="M34 49 V67 M66 49 V67"/>
+
+                <!-- Porta -->
+
+                <rect x="45"
+                      y="52"
+                      width="10"
+                      height="15"/>
+
+                <!-- Janelas -->
+
+                <rect x="37"
+                      y="53"
+                      width="5"
+                      height="7"/>
+
+                <rect x="58"
+                      y="53"
+                      width="5"
+                      height="7"/>
+
+                <!-- Base -->
+
+                <path d="M15 67 H85"/>
+
+                <!-- Reflexo na água -->
+
+                <path d="M10 74 Q30 69 50 74 T90 74"
+                      stroke="#b7a17d"/>
+
+                <path d="M25 81 Q50 76 75 81"
+                      stroke="#b7a17d"/>
+
+            </g>
+
+        </symbol>
+
+    </svg>
+
+
+    <!-- ==========================================
+         CABEÇALHO
+    =========================================== -->
+
+    <header class="header" id="header">
+
+        <a href="#inicio" class="logo">
+
+            <svg class="brand-icon"
+                 aria-hidden="true">
+
+                <use href="#brandLogo"></use>
+
+            </svg>
+
+            <div class="brand-text">
+
+                Casa na Montanha
+
+                <small>
+                    REFÚGIO &amp; NATUREZA
+                </small>
+
+            </div>
+
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="nav">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+        <nav id="nav">
+
+            <a href="#inicio">
+                Início
+            </a>
+
+            <a href="#sobre">
+                A casa
+            </a>
+
+            <a href="#galeria">
+                Galeria
+            </a>
+
+            <a href="#localizacao">
+                Localização
+            </a>
+
+            <a href="#"
+               class="btn btn-nav airbnb-link">
+
+                Reservar
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ==========================================
+             CAPA PRINCIPAL
+        =========================================== -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-images"
+                 id="heroImages">
+            </div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+
+                    NATUREZA • TRANQUILIDADE • CONFORTO
+
+                </span>
+
+                <h1>
+
+                    Seu refúgio<br>
+
+                    <em>nas montanhas.</em>
+
+                </h1>
+
+                <p>
+
+                    Desacelere, respire e descubra a beleza
+                    dos pequenos momentos em meio à natureza.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#"
+                       class="btn btn-primary airbnb-link">
+
+                        <i class="fa-regular fa-calendar"></i>
+
+                        Reservar estadia
+
+                    </a>
+
+                    <a href="#galeria"
+                       class="btn btn-outline">
+
+                        Conheça a casa
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <a href="#sobre"
+               class="scroll-down"
+               aria-label="Conhecer a casa">
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </a>
+
+        </section>
+
+
+        <!-- ==========================================
+             SOBRE A CASA
+        =========================================== -->
+
+        <section class="intro section" id="sobre">
+
+            <div class="container intro-grid">
+
+                <div class="intro-image">
+
+                    <img id="aboutImage"
+                         alt="Casa na montanha">
+
+                    <div class="image-label">
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                        Conecte-se com a natureza
+
+                    </div>
+
+                </div>
+
+                <div class="intro-content">
+
+                    <span class="section-label">
+
+                        UM LUGAR ESPECIAL
+
+                    </span>
+
+                    <h2>
+
+                        Mais que uma hospedagem,
+
+                        <em>uma experiência.</em>
+
+                    </h2>
+
+                    <p>
+
+                        Um convite para deixar a rotina para trás
+                        e aproveitar dias de tranquilidade,
+                        cercados pela beleza das montanhas.
+
+                    </p>
+
+                    <p>
+
+                        Aqui, cada momento é uma oportunidade
+                        para contemplar a paisagem, descansar
+                        e criar novas memórias.
+
+                    </p>
+
+                    <a href="#galeria"
+                       class="text-link">
+
+                        Explore nosso espaço
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             EXPERIÊNCIAS
+        =========================================== -->
+
+        <section class="experience section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+
+                        VIVA ESSA EXPERIÊNCIA
+
+                    </span>
+
+                    <h2>
+
+                        O melhor de estar aqui
+
+                    </h2>
+
+                    <p>
+
+                        Aproveite o tempo no seu próprio ritmo.
+
+                    </p>
+
+                </div>
+
+                <div class="features-grid">
+
+                    <article class="feature-card">
+
+                        <i class="fa-solid fa-mountain-sun"></i>
+
+                        <h3>Montanhas</h3>
+
+                        <p>
+
+                            Uma conexão especial com a paisagem.
+
+                        </p>
+
+                    </article>
+
+                    <article class="feature-card">
+
+                        <i class="fa-solid fa-tree"></i>
+
+                        <h3>Natureza</h3>
+
+                        <p>
+
+                            Momentos de descanso longe da rotina.
+
+                        </p>
+
+                    </article>
+
+                    <article class="feature-card">
+
+                        <i class="fa-solid fa-house"></i>
+
+                        <h3>Aconchego</h3>
+
+                        <p>
+
+                            Um espaço para aproveitar bons momentos.
+
+                        </p>
+
+                    </article>
+
+                    <article class="feature-card">
+
+                        <i class="fa-solid fa-heart"></i>
+
+                        <h3>Memórias</h3>
+
+                        <p>
+
+                            Experiências para compartilhar e recordar.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             GALERIA DE FOTOGRAFIAS
+        =========================================== -->
+
+        <section class="gallery-section section"
+                 id="galeria">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+
+                        CONHEÇA CADA DETALHE
+
+                    </span>
+
+                    <h2>
+
+                        Galeria de fotos
+
+                    </h2>
+
+                    <p>
+
+                        Descubra seu próximo refúgio.
+
+                    </p>
+
+                </div>
+
+                <!-- As 16 fotos são carregadas pelo JavaScript -->
+
+                <div class="gallery-grid"
+                     id="galleryGrid">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             RESERVAS
+        =========================================== -->
+
+        <section class="booking" id="reservas">
+
+            <div class="booking-background"
+                 id="bookingBackground">
+            </div>
+
+            <div class="booking-content">
+
+                <span class="eyebrow">
+
+                    SUA PRÓXIMA EXPERIÊNCIA
+
+                </span>
+
+                <h2>
+
+                    As montanhas<br>
+
+                    esperam por você.
+
+                </h2>
+
+                <p>
+
+                    Escolha suas datas e venha viver
+                    momentos especiais.
+
+                </p>
+
+                <a href="#"
+                   class="btn btn-primary airbnb-link">
+
+                    <i class="fa-brands fa-airbnb"></i>
+
+                    Reservar pelo Airbnb
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             LOCALIZAÇÃO
+        =========================================== -->
+
+        <section class="location section"
+                 id="localizacao">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+
+                        COMO CHEGAR
+
+                    </span>
+
+                    <h2>
+
+                        Nossa localização
+
+                    </h2>
+
+                    <p>
+
+                        Encontre seu caminho até nosso refúgio.
+
+                    </p>
+
+                </div>
+
+                <div class="location-grid">
+
+                    <div class="location-info">
+
+                        <i class="fa-solid fa-location-dot location-icon"></i>
+
+                        <h3>
+
+                            Casa na Montanha
+
+                        </h3>
+
+                        <p id="propertyAddress">
+
+                            Endereço da hospedagem
+
+                        </p>
+
+                        <a href="#"
+                           id="mapsLink"
+                           class="btn btn-dark">
+
+                            <i class="fa-solid fa-route"></i>
+
+                            Como chegar
+
+                        </a>
+
+                        <a href="#"
+                           class="contact-link whatsapp-link">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                            Fale conosco
+
+                        </a>
+
+                    </div>
+
+                    <div class="map-container">
+
+                        <iframe
+                            id="googleMap"
+                            title="Localização da hospedagem"
+                            loading="lazy"
+                            allowfullscreen
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         RODAPÉ
+    =========================================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a href="#inicio"
+                   class="footer-logo">
+
+                    <svg class="footer-brand-icon"
+                         aria-hidden="true">
+
+                        <use href="#brandLogo"></use>
+
+                    </svg>
+
+                    <h3>
+
+                        Casa na Montanha
+
+                    </h3>
+
+                    <small>
+
+                        REFÚGIO &amp; NATUREZA
+
+                    </small>
+
+                </a>
+
+                <p>
+
+                    Seu refúgio em meio à natureza.
+
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#sobre">
+
+                    A casa
+
+                </a>
+
+                <a href="#galeria">
+
+                    Galeria
+
+                </a>
+
+                <a href="#localizacao">
+
+                    Localização
+
+                </a>
+
+                <a href="#"
+                   class="airbnb-link">
+
+                    Reservas
+
+                </a>
+
+            </div>
+
+
+            <!-- ==========================================
+                 REDES SOCIAIS
+            =========================================== -->
+
+            <div class="social-links">
+
+                <!-- WhatsApp -->
+
+                <a href="#"
+                   class="whatsapp-link"
+                   aria-label="WhatsApp"
+                   title="Fale conosco pelo WhatsApp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+
+                <!-- Instagram - aguardando link -->
+
+                <a href="#"
+                   class="instagram-link"
+                   aria-label="Instagram em breve"
+                   aria-disabled="true"
+                   title="Instagram em breve"
+                   onclick="event.preventDefault()">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+
+                <!-- Airbnb -->
+
+                <a href="#"
+                   class="airbnb-link"
+                   aria-label="Airbnb"
+                   title="Reserve pelo Airbnb">
+
+                    <i class="fa-brands fa-airbnb"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- DIREITOS AUTORAIS -->
+
+        <div class="copyright">
+
+            © <span id="year"></span> Casa na Montanha.
+            Todos os direitos reservados.
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==========================================
+         WHATSAPP FLUTUANTE
+    =========================================== -->
+
+    <a href="#"
+       class="whatsapp-floating whatsapp-link"
+       aria-label="Conversar pelo WhatsApp"
+       title="Fale conosco">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- ==========================================
+         GALERIA AMPLIADA
+    =========================================== -->
+
+    <dialog class="lightbox" id="lightbox">
+
+        <button class="lightbox-close"
+                id="closeLightbox"
+                aria-label="Fechar">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <button class="lightbox-prev"
+                id="prevImage"
+                aria-label="Foto anterior">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <img id="lightboxImage"
+             alt="Fotografia ampliada">
+
+        <button class="lightbox-next"
+                id="nextImage"
+                aria-label="Próxima foto">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+        <span id="imageCounter"
+              class="image-counter">
+        </span>
+
+    </dialog>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
