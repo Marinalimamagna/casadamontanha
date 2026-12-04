@@ -1,4 +1,3 @@
-
 // ==========================================
 // CONFIGURAÇÕES DA HOSPEDAGEM
 // ==========================================
@@ -25,6 +24,7 @@ const config = {
 
     // Fotografia da apresentação
     fotoSobre: "./foto 3.jpeg",
+    videoSobre: "./casadamontanhavideo.mp4",
 
     // Fotografia da seção de reservas
     fotoReservas: "./foto2.avif",
@@ -236,11 +236,41 @@ if (slides.length > 1 && !reduzirMovimento) {
 // FOTOGRAFIA DA APRESENTAÇÃO
 // ==========================================
 
-const aboutImage = document.getElementById("aboutImage");
-
-aboutImage.src = config.fotoSobre;
-
-aboutImage.alt = "Conheça nossa casa na montanha";
+const aboutVideo = document.getElementById("aboutVideo");
+const videoToggle = document.getElementById("videoToggle");
+aboutVideo.poster = config.fotoSobre;
+aboutVideo.muted = true;
+let pausaManual = false;
+function reproduzirVideo() {
+    if (!aboutVideo.getAttribute("src")) aboutVideo.src = config.videoSobre;
+    aboutVideo.play().catch(() => {});
+}
+function atualizarBotaoVideo() {
+    const texto = aboutVideo.paused ? "Reproduzir" : "Pausar";
+    videoToggle.textContent = texto;
+    videoToggle.setAttribute("aria-label", texto + " vídeo");
+}
+aboutVideo.addEventListener("play", atualizarBotaoVideo);
+aboutVideo.addEventListener("pause", atualizarBotaoVideo);
+aboutVideo.addEventListener("error", () => {
+    const imagem = document.createElement("img");
+    imagem.src = config.fotoSobre;
+    imagem.alt = "Conheça nossa casa na montanha";
+    imagem.className = "intro-fallback";
+    aboutVideo.replaceWith(imagem);
+    videoToggle.hidden = true;
+});
+videoToggle.addEventListener("click", () => {
+    if (aboutVideo.paused) { pausaManual = false; reproduzirVideo(); }
+    else { pausaManual = true; aboutVideo.pause(); }
+});
+if (!reduzirMovimento && "IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting && !pausaManual) reproduzirVideo();
+        else aboutVideo.pause();
+    }, { threshold: 0.35 });
+    observer.observe(aboutVideo);
+}
 
 
 // ==========================================
